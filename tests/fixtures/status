@@ -1,0 +1,52 @@
+Package: bash
+Status: install ok installed
+Priority: required
+Section: shells
+Installed-Size: 1864
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Multi-Arch: foreign
+Version: 5.1-6ubuntu1.1
+Replaces: bash-completion (<< 20060301-0), bash-doc (<= 2.05-1)
+Depends: base-files (>= 2.1.12), debianutils (>= 2.15)
+Pre-Depends: libc6 (>= 2.34),
+ libtinfo6 (>= 6)
+Conffiles:
+ /etc/bash.bashrc 89269e1298235f1b12b4c16e4065ad0d
+ /etc/skel/.bash_logout 22bfb8c1dd94b5f3813a2b25da67463f
+ /etc/skel/.bashrc ee35a240758f374832e809ae0668c4e1
+Description: GNU Bourne Again SHell
+ Bash is an sh-compatible command language interpreter that executes
+ commands read from the standard input or from a file.
+ .
+ Bash also incorporates useful features from the Korn and C shells.
+Homepage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+
+Package: openssh-server
+Status: install ok installed
+Priority: optional
+Section: net
+Installed-Size: 1699
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Version: 1:8.9p1-3ubuntu0.10
+Depends: adduser, libpam-modules,
+ openssh-client (= 1:8.9p1-3ubuntu0.10)
+Conffiles:
+ /etc/default/ssh 4c6dbd7a8ad5ddd2de1f3e2eb4a8e50c
+ /etc/init.d/ssh 4e2ee1b6f1ec3b4ad9f5d1c46e5a2a3b obsolete
+ /etc/pam.d/sshd 8b4f7d3f0b2f5ba54c1a1c1e8d3e0a77
+ /etc/ssh/sshd_config 3f1e2d4c5b6a79880a1b2c3d4e5f6071
+Description: secure shell (SSH) server, for secure access from remote machines
+ This is the portable OpenBSD secure shell server.
+ It provides secure encrypted communications between two untrusted hosts
+ over an insecure network.
+
+Package: telnetd
+Status: deinstall ok config-files
+Priority: optional
+Section: net
+Installed-Size: 120
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Version: 0.17-44build1
+Conffiles:
+ /etc/inetd.conf 0123456789abcdef0123456789abcdef
+Description: basic telnet server
